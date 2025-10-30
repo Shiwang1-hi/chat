@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Chat</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container form-page">
+    <h2>➕ Create a New Chat</h2>
+    <form method="POST" action="/chats">
+      <input type="text" name="from" placeholder="Your Name" required>
+      <input type="text" name="to" placeholder="Receiver Name" required>
+      <textarea name="msg" placeholder="Type your message..." required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <a href="/chats" class="back">⬅ Back</a>
+  </div>
+</body>
+</html>
